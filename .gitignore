@@ -34,3 +34,6 @@ build/
 
 # Docker
 docker-compose.yml
+
+# Spring Boot
+src/main/resources/application.properties
